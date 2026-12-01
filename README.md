@@ -1,4 +1,6 @@
-https://github.com/user-attachments/assets/8900adc2-b6f4-43b7-ad98-f0c585f57ed2
+<p align="center">
+  <img src="nature.gif" width="700"/>
+</p>
 
 - 😁 Hi, I'm a student from Brazil, currently pursuing degree in Statistics at Unicamp.
 - 🌱 I’m currently focused on machine learning, data science and real world applications.
